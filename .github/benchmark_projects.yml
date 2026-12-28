@@ -1,4 +1,4 @@
-define: &AZ_COMMIT c199f2c4ebd3e1045ebab317e1e5f76a0d9a2627
+define: &AZ_COMMIT 17ebb0e7dbd9cf2edf8c8743df55ec532b7bf4b8
 projects:
   private-kernel-inner:
     repo: AztecProtocol/aztec-packages
